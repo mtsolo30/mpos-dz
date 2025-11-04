@@ -1,0 +1,110 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="الأسعار - برنامج نقطة البيع">
+  <Header />
+  
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>اختر الباقة المناسبة لك</h1>
+        <p>أسعار شفافة وباقات مرنة تناسب جميع أحجام المتاجر</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="pricing-grid">
+          <!-- Starter Plan -->
+          <div class="pricing-card">
+            <h3>الباقة الأساسية</h3>
+            <div class="price">
+              مجاناً
+              <span class="price-period">للأبد</span>
+            </div>
+            <ul class="pricing-features">
+              <li>حتى 100 منتج</li>
+              <li>نقطة بيع واحدة</li>
+              <li>تقارير أساسية</li>
+              <li>إدارة المخزون</li>
+              <li>طباعة الفواتير</li>
+              <li>دعم فني بالبريد</li>
+            </ul>
+            <a href="/download" class="btn btn-outline">ابدأ مجاناً</a>
+          </div>
+
+          <!-- Professional Plan -->
+          <div class="pricing-card featured">
+            <div class="pricing-badge">الأكثر شعبية</div>
+            <h3>الباقة الاحترافية</h3>
+            <div class="price">
+              2,500 دج
+              <span class="price-period">/ شهرياً</span>
+            </div>
+            <ul class="pricing-features">
+              <li>منتجات غير محدودة</li>
+              <li>حتى 3 نقاط بيع</li>
+              <li>تقارير متقدمة ورسوم بيانية</li>
+              <li>إدارة العملاء والموردين</li>
+              <li>نظام الديون والمدفوعات</li>
+              <li>نسخ احتياطي تلقائي</li>
+              <li>دعم فني عبر الهاتف</li>
+              <li>تحديثات مجانية</li>
+            </ul>
+            <a href="/download" class="btn btn-primary">جرّب مجاناً لمدة 30 يوم</a>
+          </div>
+
+          <!-- Enterprise Plan -->
+          <div class="pricing-card">
+            <h3>باقة المؤسسات</h3>
+            <div class="price">
+              مخصص
+              <span class="price-period">حسب الاحتياج</span>
+            </div>
+            <ul class="pricing-features">
+              <li>جميع مزايا الباقة الاحترافية</li>
+              <li>نقاط بيع غير محدودة</li>
+              <li>ربط الفروع مع بعضها</li>
+              <li>REST API للتكامل مع التطبيقات</li>
+              <li>تطبيق موبايل مخصص</li>
+              <li>تخصيص كامل للواجهة</li>
+              <li>دعم فني مخصص 24/7</li>
+              <li>تدريب الموظفين</li>
+            </ul>
+            <a href="/contact" class="btn btn-outline">تواصل معنا</a>
+          </div>
+        </div>
+
+        <!-- FAQ -->
+        <div style="margin-top: 5rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+          <h2 class="section-title">الأسئلة الشائعة</h2>
+          
+          <div class="feature-card" style="text-align: right; margin-bottom: 1rem;">
+            <h3>هل يمكنني تجربة البرنامج قبل الشراء؟</h3>
+            <p>نعم، نوفر نسخة تجريبية كاملة لمدة 30 يوماً دون الحاجة لبطاقة ائتمان.</p>
+          </div>
+
+          <div class="feature-card" style="text-align: right; margin-bottom: 1rem;">
+            <h3>هل يمكنني الترقية أو التخفيض بين الباقات؟</h3>
+            <p>نعم، يمكنك تغيير باقتك في أي وقت وسيتم احتساب الفرق بشكل عادل.</p>
+          </div>
+
+          <div class="feature-card" style="text-align: right; margin-bottom: 1rem;">
+            <h3>هل التحديثات مجانية؟</h3>
+            <p>نعم، جميع التحديثات والتطويرات مجانية لجميع العملاء.</p>
+          </div>
+
+          <div class="feature-card" style="text-align: right;">
+            <h3>ماذا عن الدعم الفني؟</h3>
+            <p>نوفر دعماً فنياً سريعاً عبر البريد، الهاتف، أو واتساب حسب باقتك.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

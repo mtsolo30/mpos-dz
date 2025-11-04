@@ -1,0 +1,39 @@
+---
+---
+
+<header class="header">
+  <div class="container">
+    <nav class="nav">
+      <a href="/" class="logo">
+        <span>🛒</span>
+        برنامج POS
+      </a>
+      
+      <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+        ☰
+      </button>
+
+      <ul class="nav-links">
+        <li><a href="/">الرئيسية</a></li>
+        <li><a href="/pricing">الأسعار</a></li>
+        <li><a href="/download">التحميل</a></li>
+        <li><a href="/tutorials">الشروحات</a></li>
+        <li><a href="/contact">التواصل</a></li>
+        <li>
+          <button class="theme-toggle" onclick="toggleTheme()">
+            🌙
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  // Set initial theme icon
+  const theme = localStorage.getItem('theme') || 'light';
+  const icon = document.querySelector('.theme-toggle');
+  if (icon) {
+    icon.textContent = theme === 'dark' ? '☀️' : '🌙';
+  }
+</script>

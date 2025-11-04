@@ -1,0 +1,178 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="تواصل معنا - برنامج نقطة البيع">
+  <Header />
+  
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>تواصل معنا</h1>
+        <p>نحن هنا لمساعدتك، تواصل معنا بأي طريقة تفضلها</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-container">
+          <!-- Contact Info -->
+          <div class="contact-info">
+            <h2 style="margin-bottom: 2rem;">معلومات التواصل</h2>
+            
+            <div class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div class="contact-details">
+                <h3>الهاتف</h3>
+                <p>+213 XXX XXX XXX</p>
+                <p>متاح من 9 صباحاً - 6 مساءً</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div class="contact-details">
+                <h3>البريد الإلكتروني</h3>
+                <p>support@yourpos.com</p>
+                <p>نرد خلال 24 ساعة</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">💬</div>
+              <div class="contact-details">
+                <h3>واتساب</h3>
+                <p>+213 XXX XXX XXX</p>
+                <p>دعم فني سريع</p>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div class="contact-details">
+                <h3>العنوان</h3>
+                <p>الجزائر العاصمة</p>
+                <p>الجزائر</p>
+              </div>
+            </div>
+
+            <div class="social-links" style="margin-top: 2rem;">
+              <a href="#">📘</a>
+              <a href="#">🐦</a>
+              <a href="#">📺</a>
+              <a href="#">📷</a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form">
+            <h2 style="margin-bottom: 2rem;">أرسل لنا رسالة</h2>
+            
+            <form>
+              <div class="form-group">
+                <label for="name">الاسم الكامل *</label>
+                <input 
+                  type="text" 
+                  id="name" 
+                  name="name" 
+                  class="form-control" 
+                  required 
+                  placeholder="أدخل اسمك"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">البريد الإلكتروني *</label>
+                <input 
+                  type="email" 
+                  id="email" 
+                  name="email" 
+                  class="form-control" 
+                  required 
+                  placeholder="example@email.com"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="phone">رقم الهاتف</label>
+                <input 
+                  type="tel" 
+                  id="phone" 
+                  name="phone" 
+                  class="form-control" 
+                  placeholder="+213 XXX XXX XXX"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">الموضوع *</label>
+                <select id="subject" name="subject" class="form-control" required>
+                  <option value="">اختر الموضوع</option>
+                  <option value="support">دعم فني</option>
+                  <option value="sales">استفسار عن الأسعار</option>
+                  <option value="suggestion">اقتراح أو ملاحظة</option>
+                  <option value="other">أخرى</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">الرسالة *</label>
+                <textarea 
+                  id="message" 
+                  name="message" 
+                  class="form-control" 
+                  required 
+                  placeholder="اكتب رسالتك هنا..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                إرسال الرسالة
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div style="margin-top: 5rem;">
+          <h2 class="section-title">أسئلة شائعة</h2>
+          
+          <div class="features-grid">
+            <div class="feature-card">
+              <h3>كم يستغرق الرد على استفساري؟</h3>
+              <p>نرد عادة خلال 24 ساعة من أيام العمل. الحالات العاجلة يمكن التواصل عبر واتساب.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3>هل يوجد دعم فني بعد الشراء؟</h3>
+              <p>نعم، نوفر دعماً فنياً شاملاً لجميع عملائنا عبر الهاتف، البريد، وواتساب.</p>
+            </div>
+
+            <div class="feature-card">
+              <h3>هل يمكنني حجز موعد للتدريب؟</h3>
+              <p>نعم، نوفر جلسات تدريب مباشرة لعملاء باقة المؤسسات أو بتكلفة منفصلة.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
+
+<script>
+  // Handle form submission
+  const form = document.querySelector('form');
+  form?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    
+    // هنا يمكنك إضافة كود إرسال النموذج
+    // مثلاً إلى API أو خدمة بريد إلكتروني
+    
+    alert('شكراً لتواصلك معنا! سنرد عليك في أقرب وقت.');
+    form.reset();
+  });
+</script>

@@ -1,16 +1,125 @@
 ---
-
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<Layout title="برنامج نقطة البيع - POS System">
+  <Header />
+  
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <h1>برنامج نقطة البيع الاحترافي</h1>
+        <p>نظام متكامل لإدارة مبيعات متجرك بسهولة وكفاءة عالية</p>
+        <div class="hero-buttons">
+          <a href="/download" class="btn btn-primary">تحميل نسخة تجريبية</a>
+          <a href="/tutorials" class="btn btn-secondary">شاهد الشروحات</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">مزايا البرنامج</h2>
+        <p class="section-subtitle">
+          نوفر لك جميع الأدوات التي تحتاجها لإدارة متجرك بكفاءة واحترافية
+        </p>
+        
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🛒</div>
+            <img src="/images/feature1.png" alt="إدارة المبيعات" />
+            <h3>إدارة المبيعات</h3>
+            <p>واجهة سهلة وسريعة لتسجيل المبيعات اليومية مع دعم الباركود والبحث السريع</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📊</div>
+            <img src="/images/feature2.png" alt="تقارير تفصيلية" />
+            <h3>تقارير تفصيلية</h3>
+            <p>تقارير شاملة عن المبيعات والأرباح والمخزون مع رسوم بيانية واضحة</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">📦</div>
+            <img src="/images/feature3.png" alt="إدارة المخزون" />
+            <h3>إدارة المخزون</h3>
+            <p>تتبع دقيق للمخزون مع تنبيهات تلقائية عند نفاد أو انخفاض الكميات</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">💳</div>
+            <img src="/images/feature4.png" alt="طرق دفع متعددة" />
+            <h3>طرق دفع متعددة</h3>
+            <p>دعم الدفع النقدي، بالبطاقة، الآجل، والتحويلات البنكية</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">👥</div>
+            <img src="/images/feature5.png" alt="إدارة العملاء" />
+            <h3>إدارة العملاء</h3>
+            <p>قاعدة بيانات كاملة للعملاء مع سجل المشتريات والديون</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🖨️</div>
+            <img src="/images/feature6.png" alt="طباعة الفواتير" />
+            <h3>طباعة الفواتير</h3>
+            <p>طباعة فواتير احترافية قابلة للتخصيص مع شعار متجرك</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section" style="background-color: var(--bg-secondary);">
+      <div class="container">
+        <h2 class="section-title">لماذا نحن؟</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>سريع وموثوق</h3>
+            <p>أداء عالي وسرعة في التشغيل حتى مع آلاف المنتجات</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3>آمن ومحمي</h3>
+            <p>حماية قوية لبياناتك مع نظام نسخ احتياطي تلقائي</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">💰</div>
+            <h3>أسعار تنافسية</h3>
+            <p>باقات مرنة تناسب جميع أحجام المتاجر</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">🎯</div>
+            <h3>سهل الاستخدام</h3>
+            <p>واجهة بسيطة لا تحتاج خبرة تقنية</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section">
+      <div class="container" style="text-align: center;">
+        <h2 class="section-title">جرّب البرنامج الآن مجاناً</h2>
+        <p class="section-subtitle">
+          نسخة تجريبية كاملة لمدة 30 يوماً دون الحاجة لبطاقة ائتمان
+        </p>
+        <div class="hero-buttons">
+          <a href="/download" class="btn btn-primary">تحميل النسخة التجريبية</a>
+          <a href="/contact" class="btn btn-outline">تواصل معنا</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

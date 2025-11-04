@@ -1,0 +1,141 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="تحميل البرنامج - برنامج نقطة البيع">
+  <Header />
+  
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>تحميل البرنامج</h1>
+        <p>اختر النسخة المناسبة لنظام التشغيل الخاص بك</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">النسخ المتاحة</h2>
+        
+        <div class="download-grid">
+          <!-- Windows -->
+          <div class="download-card">
+            <div class="download-icon">🪟</div>
+            <h3>Windows</h3>
+            <p class="version">الإصدار 2.5.0</p>
+            <p class="file-size">حجم الملف: 85 MB</p>
+            <p style="margin-bottom: 1.5rem; color: var(--text-secondary);">
+              متوافق مع Windows 10/11
+            </p>
+            <a href="#" class="btn btn-primary" style="width: 100%;">
+              تحميل لـ Windows
+            </a>
+          </div>
+
+          <!-- macOS -->
+          <div class="download-card">
+            <div class="download-icon">🍎</div>
+            <h3>macOS</h3>
+            <p class="version">الإصدار 2.5.0</p>
+            <p class="file-size">حجم الملف: 92 MB</p>
+            <p style="margin-bottom: 1.5rem; color: var(--text-secondary);">
+              متوافق مع macOS 11+
+            </p>
+            <a href="#" class="btn btn-primary" style="width: 100%;">
+              تحميل لـ macOS
+            </a>
+          </div>
+
+          <!-- Linux -->
+          <div class="download-card">
+            <div class="download-icon">🐧</div>
+            <h3>Linux</h3>
+            <p class="version">الإصدار 2.5.0</p>
+            <p class="file-size">حجم الملف: 78 MB</p>
+            <p style="margin-bottom: 1.5rem; color: var(--text-secondary);">
+              متوافق مع Ubuntu/Debian
+            </p>
+            <a href="#" class="btn btn-primary" style="width: 100%;">
+              تحميل لـ Linux
+            </a>
+          </div>
+
+          <!-- Android -->
+          <div class="download-card">
+            <div class="download-icon">📱</div>
+            <h3>Android</h3>
+            <p class="version">الإصدار 1.2.0</p>
+            <p class="file-size">حجم الملف: 45 MB</p>
+            <p style="margin-bottom: 1.5rem; color: var(--text-secondary);">
+              متوافق مع Android 8+
+            </p>
+            <a href="#" class="btn btn-primary" style="width: 100%;">
+              تحميل لـ Android
+            </a>
+          </div>
+        </div>
+
+        <!-- System Requirements -->
+        <div style="margin-top: 5rem; max-width: 800px; margin-left: auto; margin-right: auto;">
+          <h2 class="section-title">متطلبات التشغيل</h2>
+          
+          <div class="feature-card" style="text-align: right;">
+            <h3>الحد الأدنى</h3>
+            <ul class="pricing-features">
+              <li>معالج: Intel Core i3 أو ما يعادله</li>
+              <li>الذاكرة: 4 GB RAM</li>
+              <li>مساحة التخزين: 500 MB</li>
+              <li>نظام التشغيل: Windows 10 / macOS 11 / Ubuntu 20.04</li>
+              <li>الشاشة: دقة 1280x720 أو أعلى</li>
+            </ul>
+          </div>
+
+          <div class="feature-card" style="text-align: right; margin-top: 2rem;">
+            <h3>الموصى به</h3>
+            <ul class="pricing-features">
+              <li>معالج: Intel Core i5 أو أعلى</li>
+              <li>الذاكرة: 8 GB RAM</li>
+              <li>مساحة التخزين: 1 GB</li>
+              <li>اتصال إنترنت مستقر</li>
+              <li>طابعة حرارية لطباعة الفواتير</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Installation Guide -->
+        <div style="margin-top: 5rem;">
+          <h2 class="section-title">طريقة التثبيت</h2>
+          <div class="features-grid">
+            <div class="feature-card">
+              <div class="feature-icon">1️⃣</div>
+              <h3>حمّل البرنامج</h3>
+              <p>اختر النسخة المناسبة لنظامك وحمّل الملف</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">2️⃣</div>
+              <h3>شغّل المثبت</h3>
+              <p>افتح الملف المحمّل واتبع خطوات التثبيت</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">3️⃣</div>
+              <h3>أنشئ حساباً</h3>
+              <p>سجّل بياناتك وابدأ فترة التجربة المجانية</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon">4️⃣</div>
+              <h3>ابدأ الاستخدام</h3>
+              <p>أدخل منتجاتك وابدأ في تسجيل المبيعات</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>

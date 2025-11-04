@@ -1,0 +1,160 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+// استبدل VIDEO_IDs بمعرفات الفيديوهات الحقيقية من يوتيوب
+const videos = [
+  {
+    id: 'dQw4w9WgXcQ', // استبدل بمعرف الفيديو الحقيقي
+    title: 'مقدمة عن البرنامج',
+    description: 'تعرف على الواجهة الرئيسية ومزايا البرنامج الأساسية'
+  },
+  {
+    id: 'dQw4w9WgXcQ',
+    title: 'إضافة المنتجات',
+    description: 'كيفية إضافة وإدارة المنتجات في قاعدة البيانات'
+  },
+  {
+    id: 'dQw4w9WgXcQ',
+    title: 'تسجيل المبيعات',
+    description: 'شرح عملية البيع وطباعة الفواتير'
+  },
+  {
+    id: 'dQw4w9WgXcQ',
+    title: 'إدارة المخزون',
+    description: 'متابعة الكميات والتنبيهات والجرد'
+  },
+  {
+    id: 'dQw4w9WgXcQ',
+    title: 'التقارير المالية',
+    description: 'استخراج تقارير المبيعات والأرباح'
+  },
+  {
+    id: 'dQw4w9WgXcQ',
+    title: 'إعدادات الطابعة',
+    description: 'ربط وإعداد الطابعة الحرارية'
+  },
+  {
+    id: 'dQw4w9WgXcQ',
+    title: 'إدارة العملاء',
+    description: 'إضافة العملاء وتتبع مشترياتهم'
+  },
+  {
+    id: 'dQw4w9WgXcQ',
+    title: 'النسخ الاحتياطي',
+    description: 'كيفية حفظ واستعادة البيانات'
+  },
+  {
+    id: 'dQw4w9WgXcQ',
+    title: 'إدارة الصلاحيات',
+    description: 'إضافة مستخدمين وتحديد صلاحياتهم'
+  }
+];
+---
+
+<Layout title="شروحات الاستخدام - برنامج نقطة البيع">
+  <Header />
+  
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>شروحات استخدام البرنامج</h1>
+        <p>فيديوهات تعليمية شاملة لمساعدتك في إتقان البرنامج</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">دروس فيديو تعليمية</h2>
+        <p class="section-subtitle">
+          تعلم كيفية استخدام جميع مزايا البرنامج من خلال شروحات مبسطة وواضحة
+        </p>
+        
+        <div class="videos-grid">
+          {videos.map((video) => (
+            <div class="video-card">
+              <div class="video-wrapper">
+                <iframe
+                  src={`https://www.youtube.com/embed/${video.id}`}
+                  title={video.title}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+              <div class="video-info">
+                <h3>{video.title}</h3>
+                <p>{video.description}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Learning Path -->
+    <section class="section" style="background-color: var(--bg-secondary);">
+      <div class="container">
+        <h2 class="section-title">مسار التعلم الموصى به</h2>
+        
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">1️⃣</div>
+            <h3>المستوى الأساسي</h3>
+            <p>ابدأ بمشاهدة المقدمة وتعلم إضافة المنتجات وتسجيل المبيعات</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">2️⃣</div>
+            <h3>المستوى المتوسط</h3>
+            <p>تعلم إدارة المخزون والتقارير المالية وإدارة العملاء</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">3️⃣</div>
+            <h3>المستوى المتقدم</h3>
+            <p>إتقان الإعدادات المتقدمة والصلاحيات والنسخ الاحتياطي</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Resources -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">موارد إضافية</h2>
+        
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">📖</div>
+            <h3>دليل المستخدم PDF</h3>
+            <p>دليل شامل بالصور والشروحات التفصيلية</p>
+            <a href="#" class="btn btn-outline" style="margin-top: 1rem;">
+              تحميل الدليل
+            </a>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">❓</div>
+            <h3>الأسئلة الشائعة</h3>
+            <p>إجابات على أكثر الأسئلة شيوعاً</p>
+            <a href="#" class="btn btn-outline" style="margin-top: 1rem;">
+              مشاهدة الأسئلة
+            </a>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon">💬</div>
+            <h3>مجموعة الدعم</h3>
+            <p>انضم لمجموعة المستخدمين على واتساب</p>
+            <a href="#" class="btn btn-outline" style="margin-top: 1rem;">
+              الانضمام للمجموعة
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
